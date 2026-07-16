@@ -1,0 +1,7 @@
+Column,Data Type,Description
+Product_ID,String,Unique product identifier
+Advertising_Budget,Integer,Advertising budget spent
+Discount,Integer,Discount percentage
+Price,Integer,Product price
+Holiday,Categorical,Yes or No indicating holiday season
+Sales,Float,Actual sales (target variable)
