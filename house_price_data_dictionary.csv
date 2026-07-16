@@ -1,0 +1,11 @@
+Column,Data Type,Description
+House_ID,String,Unique house identifier
+Area_sqft,Integer,House area in square feet
+Bedrooms,Integer,Number of bedrooms
+Bathrooms,Integer,Number of bathrooms
+Floors,Integer,Number of floors
+Parking,Integer,Number of parking spaces
+House_Age,Integer,Age of the house in years
+Location_Rating,Integer (1-10),Location quality rating
+Price,Integer,Actual house price (target)
+Predicted_Price,Integer,Price predicted by the Linear Regression model

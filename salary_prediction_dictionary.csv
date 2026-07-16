@@ -1,0 +1,10 @@
+Column,Data Type,Description
+Student_ID,String,Unique student identifier
+CGPA,Float,Student CGPA
+Internship,Categorical,Yes/No internship completed
+Projects_Completed,Integer,Number of projects completed
+Certifications,Integer,Number of certifications
+Technical_Skills,Integer,Technical skill rating (1-10)
+Communication_Skills,Integer,Communication skill rating (1-10)
+Salary,Float,Actual salary (target variable)
+Predicted_Salary,Float,Salary predicted by the model
